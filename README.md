@@ -3,7 +3,7 @@ OVERVIEW
 
 This project presents a hybrid stock recommendation system that combines LSTM-based time series forecasting with FinBERT sentiment analysis to generate Buy, Sell, or Hold signals. It integrates historical stock data with financial news sentiment to improve prediction quality.
 
-FEATURES
+#FEATURES
 LSTM model for stock price prediction
 FinBERT-based financial sentiment analysis
 Integration of quantitative and qualitative data
